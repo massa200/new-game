@@ -8,4 +8,6 @@ canvas{
     background-color:#ffffff;}
 #exp{color: black;font-size:20px}
 
-.kaishi{font-size: 100px;background-color: red;}
+.kaishi{font-size: 58px;background-color: blue;border: solid 5px rgb(161, 181, 239); }
+#bomb{text-align: center;}
+#life{font-size: 35px;}
